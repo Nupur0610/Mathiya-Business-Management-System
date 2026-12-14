@@ -8,14 +8,6 @@ A full-stack MERN web application built to manage the day-to-day operations of a
 
 My father's business involves daily orders, deliveries, payments and returns across many shops and distributors. Tracking everything manually made balances and dues hard to see at a glance, and small mistakes were easy to make. This system replaces that manual record keeping.
 
-## Screenshots
-
-> Add 3-4 screenshots here (blur real names and amounts).
-
-| Dashboard | Reports | Mobile View |
-|-----------|---------|-------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Reports](screenshots/reports.png) | ![Mobile](screenshots/mobile.png) |
-
 ## Features
 
 - **Login protected:** the app opens only after signing in with a password
